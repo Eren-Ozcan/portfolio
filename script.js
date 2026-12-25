@@ -527,7 +527,9 @@
           }
         });
       },
-      { threshold: 0.15 }
+      // Not a ratio of the element: a section several screens tall (projects on
+      // a phone) can never have 15% of itself in view and would stay hidden.
+      { threshold: 0, rootMargin: "0px 0px -12% 0px" }
     );
     revealEls.forEach(function (el) { observer.observe(el); });
   } else {
