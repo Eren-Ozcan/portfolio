@@ -921,7 +921,9 @@ main {
   box-shadow: 0 1.5px 0 0 color-mix(in srgb, var(--accent) 45%, transparent);
   transition: box-shadow 0.2s ease, color 0.2s ease;
 }
-.post-title:hover,
+/* Posts still in progress are plain text, not links */
+span.post-title { box-shadow: none; color: var(--muted); }
+a.post-title:hover,
 .project-links a:hover {
   color: var(--accent);
   box-shadow: 0 0 0 transparent;
