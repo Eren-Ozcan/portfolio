@@ -843,6 +843,41 @@ main {
   font-weight: 600;
 }
 
+/* Project cards with a screenshot on top */
+.bento-card.has-media { justify-content: flex-start; padding-top: 0; }
+.has-media .card-accent { z-index: 1; }
+.bento-card .project-head { flex-wrap: wrap; gap: 0.15rem 0.75rem; }
+.has-media .project-links { margin-top: auto; }
+.project-links { flex-wrap: wrap; row-gap: 0.6rem; }
+.card-media {
+  margin: 0 -1.75rem 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 17 / 10;
+  object-fit: cover;
+}
+.bento-large .card-media img { aspect-ratio: 2 / 1; }
+.card-status {
+  align-self: flex-start;
+  margin-bottom: -0.5rem;
+  color: var(--accent-3);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.card-status::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
 /* Timeline */
 .timeline {
   list-style: none;

@@ -537,7 +537,7 @@
   }
 
   // Language: TR/EN toggle. Elements tagged data-i18n / data-i18n-html /
-  // data-i18n-aria-label / data-i18n-title get swapped from this dictionary;
+  // data-i18n-aria-label / data-i18n-title / data-i18n-alt get swapped from this dictionary;
   // everything else (names, tech terms already in English, links) is left alone.
   var LANG_KEY = "site-lang";
   var TRANSLATIONS = {
@@ -584,13 +584,39 @@
       "exp.desc4": "C# ve .NET Framework ile iç yazılım sistemleri geliştirdim; sistem analizi, hata ayıklama ve veritabanı entegrasyonu üzerine çalıştım.",
       "proj.heading": "Öne çıkan işler",
       "proj.sub": "Üzerinde çalıştığım / tamamladığım projelerden bir seçki.",
-      "proj.desc1": "Gezegen bazlı custom yerçekimi sistemi ve yıkılabilir ortamlara sahip tam bir 2D turn-based shooter. Rüzgâr direnci ve yerçekimi etkili fizik simülasyonu, OOP tabanlı modüler yetenek mimarisi, aksiyon kuyruğu ve state management içeren combat sistemi; object pooling ile performans optimizasyonu.",
+      "proj.desc1": "Gezegen bazlı custom yerçekimi sistemi ve yıkılabilir ortamlara sahip bir 2D turn-based shooter. Çevrimiçi çok oyunculu maçlar, rüzgâr direnci ve yerçekimi etkili fizik simülasyonu, OOP tabanlı modüler yetenek mimarisi, aksiyon kuyruğu ve state management içeren combat sistemi; object pooling ile performans optimizasyonu.",
+      "proj.alt1": "Cosmic Rumble: kraterlerle oyulmuş bir gezegen ve silah çubuğu",
       "proj.repo": "Repo →",
-      "proj.descReefy": "Sakinleştirici bir akvaryum bakım ve koleksiyon oyunu: balıkları besle, tankı temizle, dekor topla. Saatlik kazanç, görevler ve arkadaş sistemiyle boş zaman katmanı.",
-      "proj.descLGH": "Godot 4.7 ile geliştirilmiş, kesit görünümlü bir otel yönetim ve dekorasyon oyunu.",
-      "proj.descCenge": "Klasik Türk usulü çengel bulmaca: 232 bulmaca, üç zorluk seviyesi, günlük bulmaca ve seri (streak) sistemi.",
-      "proj.desc2": "Kurduğum bağımsız oyun stüdyosu; farklı platform ve motorlarda (Unity, Godot, web) özgün oyunlar geliştiriyoruz — aralarında Cosmic Rumble de var.",
+      "proj.descReefy": "Sakinleştirici bir akvaryum bakım ve koleksiyon oyunu: balıkları besle, camı temizle, yumurtadan yeni türler çıkar, dekor topla. Yedi biyomda 25 akvaryum, günlük görevler ve uygulama kapalıyken de süren kazanç.",
+      "proj.altReefy": "Reefy: akvaryum, yumurta dükkânı ve tür koleksiyonu ekranları",
+      "proj.descLGH": "Kesit görünümlü bir otel yönetim ve dekorasyon oyunu: oda kur, döşe, vardiyayı başlat, geliri yeniden yatır. Görev zinciri, başarımlar, çevrimdışı kazanç ve bulut kaydı var.",
+      "proj.altLGH": "Little Grand Hotel: otelin kesiti, oda dekorasyonu ve inşa ekranları",
+      "proj.descCenge": "Klasik Türk usulü çengel bulmaca: 271 bulmaca, üç zorluk seviyesi, günlük bulmaca ve seri (streak) sistemi. Bulmacaları kendi yazdığım üretici oluşturup doğruluyor.",
+      "proj.altCenge": "Çengel Bulmaca: ana ekran, bulmaca ve kedi koleksiyonu",
+      "proj.descArrow": "Tek dokunuşla oynanan bir bulmaca: kıvrımlı okları doğru sırayla fırlat, çevredeki katmanlı blokları kır. 2000 seviye, renk körü modu ve seviyeleri üretip denetleyen bir IDA* çözücü.",
+      "proj.altArrow": "Arrow Crack: öğretici seviye, ok yumağı ve renk körü modu",
+      "proj.descNugget": "Sakin bir derede geçen, tek elle oynanan dikey bir altın arama idle oyunu: altını topla, ekip kur, teknelerini büyüt ve yeni derelere geç. Oyun mantığı motordan bağımsız C# ile yazıldı ve ayrıca test ediliyor.",
+      "proj.altNugget": "Nugget Creek: iki tekne seviyesi ve dere haritası",
+      "proj.descBuzz": "Dikey, low-poly bir idle oyun: arılar nektarı kovana taşır, bal yeni arılar kazandırır ve solgun bahçe çalıştıkça renklenir.",
+      "proj.altBuzz": "Buzzfield: solgun bahçeden çiçek açmış bahçeye üç aşama",
+      "proj.descDomina": "Samuray dojosu yönetimi (çalışma adı): savaşçı yetiştirir, göreve yollar ve tam otomatik dövüşleri izlersin; tek müdahalen ekibi geri çekmektir. Deterministik simülasyon çekirdeği ve Twitch/Kick sohbet entegrasyonu.",
+      "proj.altDomina": "Domina: gece vakti dojo avlusu",
+      "proj.descBabel": "1-8 kişilik çevrimiçi co-op inşaat komedisi: sakar işçilerle Babil Kulesi'ni tuğla tuğla yükselt; kule yükseldikçe birbirinizi anlamak zorlaşır.",
+      "proj.altBabel": "Babel: yükselen kule ve çevresindeki şantiye",
+      "proj.descThinIce": "Kutup gecesinde bir igloda geçen, birinci şahıs balık tutma gerilimi (çalışma adı): sobayı canlı tut, buzdaki karanlık deliğin başında biraz daha kalmaya ya da bırakmaya karar ver.",
+      "proj.altThinIce": "Thin Ice: iglonun içinde yanan soba, erken görünüm denemesi",
+      "proj.descPlumpet": "Claude Code konuşması uzadıkça tombullaşan küçük bir masaüstü hayvanı; yuvarlanmaya başlayınca bağlamı sıkıştırma vakti gelmiştir. Bağımlılığı yok, resmi olmayan bir hayran projesi.",
+      "proj.altPlumpet": "Plumpet: terminalin altında büyümüş masaüstü hayvanı",
+      "proj.desc2": "Kurduğum bağımsız oyun stüdyosu; farklı platform ve motorlarda (Unity, Godot, web) özgün oyunlar geliştiriyoruz. Reefy, Little Grand Hotel ve Çengel Bulmaca Google Play'de yayında.",
       "proj.visit": "Siteyi ziyaret et →",
+      "proj.play": "Google Play →",
+      "proj.demo": "Tarayıcıda oyna →",
+      "proj.video": "Demo videosu →",
+      "proj.status.prep": "Yayına hazırlanıyor",
+      "proj.status.live": "Google Play'de",
+      "proj.status.test": "Kapalı testte",
+      "proj.status.dev": "Geliştiriliyor",
+      "proj.status.oss": "Açık kaynak",
       "proj.moreTitle": "Daha fazlası GitHub'da",
       "proj.moreDesc": "Diğer küçük projelerimi, denemelerimi ve okul projelerimi GitHub profilimde bulabilirsin.",
       "proj.profile": "Profil →",
@@ -679,13 +705,39 @@
       "exp.desc4": "I developed internal software systems with C# and .NET Framework; I worked on system analysis, debugging, and database integration.",
       "proj.heading": "Featured work",
       "proj.sub": "A selection of projects I've worked on or completed.",
-      "proj.desc1": "A complete 2D turn-based shooter with a planet-based custom gravity system and destructible environments. Physics simulation driven by wind resistance and gravity, an OOP-based modular ability architecture, a combat system with an action queue and state management, and performance optimization via object pooling.",
+      "proj.desc1": "A 2D turn-based shooter with a planet-based custom gravity system and destructible environments. Online multiplayer matches, physics simulation driven by wind resistance and gravity, an OOP-based modular ability architecture, a combat system with an action queue and state management, and performance optimization via object pooling.",
+      "proj.alt1": "Cosmic Rumble: a planet carved up by craters, with the weapon bar below",
       "proj.repo": "Repo →",
-      "proj.descReefy": "A soothing aquarium care and collection game: feed your fish, clean the tank, collect decor. An idle layer with hourly earnings, quests, and friends.",
-      "proj.descLGH": "A cross-section hotel management and decoration game built in Godot 4.7.",
-      "proj.descCenge": "A classic Turkish-style crossword: 232 puzzles, three difficulties, a daily puzzle, and a streak system.",
-      "proj.desc2": "An independent game studio I founded, building original games across different platforms and engines (Unity, Godot, web) — including Cosmic Rumble.",
+      "proj.descReefy": "A cozy aquarium care and collection game: feed your fish, clean the glass, hatch new species, and collect decor. 25 tanks across seven biomes, daily quests, and income that keeps running while the app is closed.",
+      "proj.altReefy": "Reefy: the aquarium, the egg shop and the species collection",
+      "proj.descLGH": "A cross-section hotel management and decoration game: build rooms, furnish them, run a shift, and reinvest the income. With a quest chain, achievements, offline earnings, and cloud saves.",
+      "proj.altLGH": "Little Grand Hotel: the hotel cutaway, room decoration and build screens",
+      "proj.descCenge": "A classic Turkish-style crossword: 271 puzzles, three difficulties, a daily puzzle, and a streak system. The puzzles are built and validated by a generator I wrote.",
+      "proj.altCenge": "Çengel Bulmaca: the home screen, a puzzle and the cat collection",
+      "proj.descArrow": "A tap-only puzzle: fire bent arrows out of a tangle in the right order to break the layered blocks around it. 2000 levels, a colour-blind mode, and an IDA* solver that generates and checks the boards.",
+      "proj.altArrow": "Arrow Crack: a tutorial level, an arrow tangle and the colour-blind mode",
+      "proj.descNugget": "A one-handed portrait idle game about panning for gold on a quiet creek: collect gold, hire a crew, grow your dredge, and move on to new creeks. The game logic is engine-free C# with its own test suite.",
+      "proj.altNugget": "Nugget Creek: two dredge tiers and the creek map",
+      "proj.descBuzz": "A portrait low-poly idle game: bees carry nectar to the hive, honey buys more bees, and the faded garden blooms into colour as it is worked.",
+      "proj.altBuzz": "Buzzfield: three stages from a faded garden to one in full bloom",
+      "proj.descDomina": "Samurai dojo management (working title): you train warriors, send them out, and watch fully automatic fights where your only order is to pull the party out. Built on a deterministic simulation core with Twitch/Kick chat integration.",
+      "proj.altDomina": "Domina: the dojo yard at night",
+      "proj.descBabel": "An online co-op building comedy for 1-8 players: raise the Tower of Babel brick by brick with a crew of clumsy workers, and the higher it gets, the harder it is to understand each other.",
+      "proj.altBabel": "Babel: the rising tower and the building site around it",
+      "proj.descThinIce": "A first-person fishing tension game set in an igloo during the polar night (working title): keep the stove alive, and decide whether to stay at the black hole in the ice a little longer or let go.",
+      "proj.altThinIce": "Thin Ice: the burning stove inside the igloo, an early look test",
+      "proj.descPlumpet": "A tiny desktop pet that gets chubbier as your Claude Code conversation grows; when it starts to look round, it is time to compact the context. No dependencies, an unofficial fan project.",
+      "proj.altPlumpet": "Plumpet: the desktop pet, grown round below a terminal",
+      "proj.desc2": "An independent game studio I founded, building original games across different platforms and engines (Unity, Godot, web). Reefy, Little Grand Hotel and Çengel Bulmaca are live on Google Play.",
       "proj.visit": "Visit site →",
+      "proj.play": "Google Play →",
+      "proj.demo": "Play in browser →",
+      "proj.video": "Demo video →",
+      "proj.status.prep": "Preparing for release",
+      "proj.status.live": "On Google Play",
+      "proj.status.test": "In closed testing",
+      "proj.status.dev": "In development",
+      "proj.status.oss": "Open source",
       "proj.moreTitle": "More on GitHub",
       "proj.moreDesc": "You can find my other small projects, experiments, and school projects on my GitHub profile.",
       "proj.profile": "Profile →",
@@ -757,6 +809,10 @@
     document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
       var val = dict[el.getAttribute("data-i18n-title")];
       if (val != null) el.setAttribute("title", val);
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      var val = dict[el.getAttribute("data-i18n-alt")];
+      if (val != null) el.setAttribute("alt", val);
     });
     if (metaDescEl) metaDescEl.setAttribute("content", dict["meta.description"]);
     if (langToggle) langToggle.setAttribute("data-active", l);

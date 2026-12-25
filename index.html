@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -230,19 +230,17 @@
 
     <div class="bento-grid">
 
-      <article class="bento-card bento-large">
+      <article class="bento-card has-media bento-large">
         <div class="card-accent accent-purple"></div>
+        <div class="card-media">
+          <img src="assets/projects/cosmic-rumble.webp" alt="Cosmic Rumble: kraterlerle oyulmuş bir gezegen ve silah çubuğu" data-i18n-alt="proj.alt1" width="1360" height="680" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.prep">Yayına hazırlanıyor</span>
         <div class="project-head">
           <h3>Cosmic Rumble — 2D Turn-Based Shooter</h3>
           <span class="stack">Unity · C#</span>
         </div>
-        <p data-i18n="proj.desc1">
-          Gezegen bazlı custom yerçekimi sistemi ve yıkılabilir ortamlara sahip
-          tam bir 2D turn-based shooter. Rüzgâr direnci ve yerçekimi etkili
-          fizik simülasyonu, OOP tabanlı modüler yetenek mimarisi, aksiyon
-          kuyruğu ve state management içeren combat sistemi; object pooling ile
-          performans optimizasyonu.
-        </p>
+        <p data-i18n="proj.desc1">Gezegen bazlı custom yerçekimi sistemi ve yıkılabilir ortamlara sahip bir 2D turn-based shooter. Çevrimiçi çok oyunculu maçlar, rüzgâr direnci ve yerçekimi etkili fizik simülasyonu, OOP tabanlı modüler yetenek mimarisi, aksiyon kuyruğu ve state management içeren combat sistemi; object pooling ile performans optimizasyonu.</p>
         <div class="skill-pills">
           <span class="pill">Unity 2D</span>
           <span class="pill">Physics2D</span>
@@ -250,56 +248,179 @@
           <span class="pill">Unity UI</span>
         </div>
         <div class="project-links">
+          <a href="https://yilkgames.com/games/cosmicrumble/" target="_blank" rel="noopener" data-i18n="proj.visit">Siteyi ziyaret et →</a>
           <a href="https://github.com/Eren-Ozcan/CosmicRumble" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
         </div>
       </article>
 
-      <article class="bento-card">
+      <article class="bento-card has-media">
         <div class="card-accent accent-coral"></div>
+        <div class="card-media">
+          <img src="assets/projects/reefy.webp" alt="Reefy: akvaryum, yumurta dükkânı ve tür koleksiyonu ekranları" data-i18n-alt="proj.altReefy" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.live">Google Play'de</span>
         <div class="project-head">
           <h3>Reefy — Aquarium Care Game</h3>
-          <span class="stack">Godot 4.7 · Web/Android</span>
+          <span class="stack">TypeScript · PixiJS</span>
         </div>
-        <p data-i18n="proj.descReefy">
-          Sakinleştirici bir akvaryum bakım ve koleksiyon oyunu: balıkları
-          besle, tankı temizle, dekor topla. Saatlik kazanç, görevler ve
-          arkadaş sistemiyle boş zaman katmanı.
-        </p>
+        <p data-i18n="proj.descReefy">Sakinleştirici bir akvaryum bakım ve koleksiyon oyunu: balıkları besle, camı temizle, yumurtadan yeni türler çıkar, dekor topla. Yedi biyomda 25 akvaryum, günlük görevler ve uygulama kapalıyken de süren kazanç.</p>
         <div class="project-links">
-          <a href="https://github.com/Eren-Ozcan/reefy" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+          <a href="https://play.google.com/store/apps/details?id=com.yilkgames.reefy" target="_blank" rel="noopener" data-i18n="proj.play">Google Play →</a>
+          <a href="https://eren-ozcan.github.io/reefy/" target="_blank" rel="noopener" data-i18n="proj.demo">Tarayıcıda oyna →</a>
           <a href="https://yilkgames.com/games/reefy/" target="_blank" rel="noopener" data-i18n="proj.visit">Siteyi ziyaret et →</a>
+          <a href="https://github.com/Eren-Ozcan/reefy" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
         </div>
       </article>
 
-      <article class="bento-card">
+      <article class="bento-card has-media">
         <div class="card-accent accent-teal"></div>
+        <div class="card-media">
+          <img src="assets/projects/little-grand-hotel.webp" alt="Little Grand Hotel: otelin kesiti, oda dekorasyonu ve inşa ekranları" data-i18n-alt="proj.altLGH" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.live">Google Play'de</span>
         <div class="project-head">
           <h3>Little Grand Hotel</h3>
-          <span class="stack">Godot 4.7 · Web/Android</span>
+          <span class="stack">Godot 4.7 · GDScript</span>
         </div>
-        <p data-i18n="proj.descLGH">
-          Godot 4.7 ile geliştirilmiş, kesit görünümlü bir otel yönetim ve
-          dekorasyon oyunu.
-        </p>
+        <p data-i18n="proj.descLGH">Kesit görünümlü bir otel yönetim ve dekorasyon oyunu: oda kur, döşe, vardiyayı başlat, geliri yeniden yatır. Görev zinciri, başarımlar, çevrimdışı kazanç ve bulut kaydı var.</p>
         <div class="project-links">
-          <a href="https://github.com/Eren-Ozcan/LittleGrandHotel" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+          <a href="https://play.google.com/store/apps/details?id=com.littlegrandhotel.app" target="_blank" rel="noopener" data-i18n="proj.play">Google Play →</a>
+          <a href="https://eren-ozcan.github.io/LittleGrandHotel/" target="_blank" rel="noopener" data-i18n="proj.demo">Tarayıcıda oyna →</a>
           <a href="https://yilkgames.com/games/little-grand-hotel/" target="_blank" rel="noopener" data-i18n="proj.visit">Siteyi ziyaret et →</a>
+          <a href="https://github.com/Eren-Ozcan/LittleGrandHotel" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
         </div>
       </article>
 
-      <article class="bento-card">
+      <article class="bento-card has-media">
         <div class="card-accent accent-purple"></div>
+        <div class="card-media">
+          <img src="assets/projects/cengel-bulmaca.webp" alt="Çengel Bulmaca: ana ekran, bulmaca ve kedi koleksiyonu" data-i18n-alt="proj.altCenge" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.live">Google Play'de</span>
         <div class="project-head">
           <h3>Çengel Bulmaca</h3>
-          <span class="stack">Godot 4.7 · Android</span>
+          <span class="stack">TypeScript · Capacitor</span>
         </div>
-        <p data-i18n="proj.descCenge">
-          Klasik Türk usulü çengel bulmaca: 232 bulmaca, üç zorluk seviyesi,
-          günlük bulmaca ve seri (streak) sistemi.
-        </p>
+        <p data-i18n="proj.descCenge">Klasik Türk usulü çengel bulmaca: 271 bulmaca, üç zorluk seviyesi, günlük bulmaca ve seri (streak) sistemi. Bulmacaları kendi yazdığım üretici oluşturup doğruluyor.</p>
         <div class="project-links">
-          <a href="https://github.com/Eren-Ozcan/cengeBulmaca" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+          <a href="https://play.google.com/store/apps/details?id=com.cengelbulmaca.app" target="_blank" rel="noopener" data-i18n="proj.play">Google Play →</a>
+          <a href="https://eren-ozcan.github.io/cengeBulmaca/demo/" target="_blank" rel="noopener" data-i18n="proj.demo">Tarayıcıda oyna →</a>
           <a href="https://yilkgames.com/games/cengel-bulmaca/" target="_blank" rel="noopener" data-i18n="proj.visit">Siteyi ziyaret et →</a>
+          <a href="https://github.com/Eren-Ozcan/cengeBulmaca" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-coral"></div>
+        <div class="card-media">
+          <img src="assets/projects/arrow-crack.webp" alt="Arrow Crack: öğretici seviye, ok yumağı ve renk körü modu" data-i18n-alt="proj.altArrow" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.test">Kapalı testte</span>
+        <div class="project-head">
+          <h3>Arrow Crack</h3>
+          <span class="stack">TypeScript · Canvas</span>
+        </div>
+        <p data-i18n="proj.descArrow">Tek dokunuşla oynanan bir bulmaca: kıvrımlı okları doğru sırayla fırlat, çevredeki katmanlı blokları kır. 2000 seviye, renk körü modu ve seviyeleri üretip denetleyen bir IDA* çözücü.</p>
+        <div class="project-links">
+          <a href="https://eren-ozcan.github.io/arrow-crack/" target="_blank" rel="noopener" data-i18n="proj.demo">Tarayıcıda oyna →</a>
+          <a href="https://github.com/Eren-Ozcan/arrow-crack" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-teal"></div>
+        <div class="card-media">
+          <img src="assets/projects/nugget-creek.webp" alt="Nugget Creek: iki tekne seviyesi ve dere haritası" data-i18n-alt="proj.altNugget" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.test">Kapalı testte</span>
+        <div class="project-head">
+          <h3>Nugget Creek</h3>
+          <span class="stack">Unity 6 · C#</span>
+        </div>
+        <p data-i18n="proj.descNugget">Sakin bir derede geçen, tek elle oynanan dikey bir altın arama idle oyunu: altını topla, ekip kur, teknelerini büyüt ve yeni derelere geç. Oyun mantığı motordan bağımsız C# ile yazıldı ve ayrıca test ediliyor.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/NuggetCreek" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-purple"></div>
+        <div class="card-media">
+          <img src="assets/projects/buzzfield.webp" alt="Buzzfield: solgun bahçeden çiçek açmış bahçeye üç aşama" data-i18n-alt="proj.altBuzz" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.test">Kapalı testte</span>
+        <div class="project-head">
+          <h3>Buzzfield: Bloom Idle</h3>
+          <span class="stack">Unity 6 · URP</span>
+        </div>
+        <p data-i18n="proj.descBuzz">Dikey, low-poly bir idle oyun: arılar nektarı kovana taşır, bal yeni arılar kazandırır ve solgun bahçe çalıştıkça renklenir.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/Buzzfield" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-coral"></div>
+        <div class="card-media">
+          <img src="assets/projects/domina.webp" alt="Domina: gece vakti dojo avlusu" data-i18n-alt="proj.altDomina" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.dev">Geliştiriliyor</span>
+        <div class="project-head">
+          <h3>Domina</h3>
+          <span class="stack">Godot 4 · C#</span>
+        </div>
+        <p data-i18n="proj.descDomina">Samuray dojosu yönetimi (çalışma adı): savaşçı yetiştirir, göreve yollar ve tam otomatik dövüşleri izlersin; tek müdahalen ekibi geri çekmektir. Deterministik simülasyon çekirdeği ve Twitch/Kick sohbet entegrasyonu.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/Domina" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-teal"></div>
+        <div class="card-media">
+          <img src="assets/projects/babel.webp" alt="Babel: yükselen kule ve çevresindeki şantiye" data-i18n-alt="proj.altBabel" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.dev">Geliştiriliyor</span>
+        <div class="project-head">
+          <h3>Babel</h3>
+          <span class="stack">Unity 6 · FishNet</span>
+        </div>
+        <p data-i18n="proj.descBabel">1-8 kişilik çevrimiçi co-op inşaat komedisi: sakar işçilerle Babil Kulesi'ni tuğla tuğla yükselt; kule yükseldikçe birbirinizi anlamak zorlaşır.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/babel" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-purple"></div>
+        <div class="card-media">
+          <img src="assets/projects/thin-ice.webp" alt="Thin Ice: iglonun içinde yanan soba, erken görünüm denemesi" data-i18n-alt="proj.altThinIce" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.dev">Geliştiriliyor</span>
+        <div class="project-head">
+          <h3>Thin Ice</h3>
+          <span class="stack">Unreal Engine 5 · C++</span>
+        </div>
+        <p data-i18n="proj.descThinIce">Kutup gecesinde bir igloda geçen, birinci şahıs balık tutma gerilimi (çalışma adı): sobayı canlı tut, buzdaki karanlık deliğin başında biraz daha kalmaya ya da bırakmaya karar ver.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/thinice" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
+        </div>
+      </article>
+
+      <article class="bento-card has-media">
+        <div class="card-accent accent-coral"></div>
+        <div class="card-media">
+          <img src="assets/projects/plumpet.webp" alt="Plumpet: terminalin altında büyümüş masaüstü hayvanı" data-i18n-alt="proj.altPlumpet" width="816" height="480" loading="lazy" decoding="async">
+        </div>
+        <span class="card-status" data-i18n="proj.status.oss">Açık kaynak</span>
+        <div class="project-head">
+          <h3>Plumpet</h3>
+          <span class="stack">Python</span>
+        </div>
+        <p data-i18n="proj.descPlumpet">Claude Code konuşması uzadıkça tombullaşan küçük bir masaüstü hayvanı; yuvarlanmaya başlayınca bağlamı sıkıştırma vakti gelmiştir. Bağımlılığı yok, resmi olmayan bir hayran projesi.</p>
+        <div class="project-links">
+          <a href="https://github.com/Eren-Ozcan/plumpet/blob/main/docs/demo.mp4" target="_blank" rel="noopener" data-i18n="proj.video">Demo videosu →</a>
+          <a href="https://github.com/Eren-Ozcan/plumpet" target="_blank" rel="noopener" data-i18n="proj.repo">Repo →</a>
         </div>
       </article>
 
@@ -309,17 +430,13 @@
           <h3>Yilk Games</h3>
           <span class="stack">Unity · Godot 4.7 · Web</span>
         </div>
-        <p data-i18n="proj.desc2">
-          Kurduğum bağımsız oyun stüdyosu; farklı platform ve motorlarda
-          (Unity, Godot, web) özgün oyunlar geliştiriyoruz — aralarında
-          Cosmic Rumble de var.
-        </p>
+        <p data-i18n="proj.desc2">Kurduğum bağımsız oyun stüdyosu; farklı platform ve motorlarda (Unity, Godot, web) özgün oyunlar geliştiriyoruz. Reefy, Little Grand Hotel ve Çengel Bulmaca Google Play'de yayında.</p>
         <div class="project-links">
           <a href="https://yilkgames.com/" target="_blank" rel="noopener" data-i18n="proj.visit">Siteyi ziyaret et →</a>
         </div>
       </article>
 
-      <article class="bento-card">
+      <article class="bento-card bento-wide">
         <div class="card-accent accent-teal"></div>
         <div class="project-head">
           <h3 data-i18n="proj.moreTitle">Daha fazlası GitHub'da</h3>
@@ -455,6 +572,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=1"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
