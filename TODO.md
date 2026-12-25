@@ -19,7 +19,7 @@ This file tracks what's been done and what's left on the portfolio site. Work ca
   - Writing section's placeholder titles updated to match real areas of expertise (still marked "coming soon" — no real posts yet)
 - [x] Hero background replaced with the cloud structure from joshwcomeau.com (hills removed): sky gradient + 2-layer cloud bank + foreground cloud floor in the page background color; SVG paths taken exactly from the HTTrack copy in `C:\Benim Web Sitem`, rainbow in the same spot (anchored to the avatar, rising from behind the clouds)
 - [x] CV updated (`assets/Eren_Ozcan_CV.pdf`, from the current PDF on Desktop): the Etki-Academy VR Developer role now shows as finished (April 2023 – April 2025, not "Present"), description switched to past tense — the TR/EN i18n strings (`script.js`) and the default text in `index.html` were both updated
-- [x] Projects section refreshed (2026-12-25): 11 project cards with in-game screenshots, status labels, and Google Play / browser demo / repo links; Reefy and Çengel Bulmaca now show their real stack (TypeScript, not Godot)
+- [x] Projects section refreshed (2026-12-25): 14 project cards with in-game screenshots, status labels, and Google Play / browser demo / repo links; Reefy and Çengel Bulmaca now show their real stack (TypeScript, not Godot)
 
 ## To do
 
