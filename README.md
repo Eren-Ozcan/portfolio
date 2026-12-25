@@ -16,6 +16,7 @@ Personal portfolio for **Eren Özcan** — Junior Game Developer & Gameplay Prog
 - Light/dark theme toggle
 - Interactive rainbow hero configurator (canvas, draggable, saved settings)
 - Sections: Experience, Projects, Writing, Education, Contact
+- Project cards with in-game screenshots, a status label, and links to Google Play, browser demos and repos
 - No dependencies beyond Google Fonts — loads fast, no build pipeline
 
 ## Running locally
@@ -25,6 +26,12 @@ Just open `index.html` in a browser, or serve it:
 ```
 npx serve .
 ```
+
+## Adding a project card
+
+1. Put an in-game screenshot in `assets/projects/<slug>.webp`: 816x480 for a normal card, 1360x680 for the large one. Store artwork does not belong in this repo.
+2. Copy a `bento-card has-media` article in `index.html`.
+3. Add the `proj.desc…` and `proj.alt…` strings to both languages in `script.js`; the status labels are the `proj.status.*` keys.
 
 ## Deploy (Cloudflare Pages)
 
