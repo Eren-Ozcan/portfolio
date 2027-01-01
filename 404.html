@@ -3,69 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>404 — Page not found — Eren Özcan</title>
+<title>Page not found, Eren Özcan</title>
 <meta name="robots" content="noindex">
-<link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
-<script>
-  (function () {
-    var stored = localStorage.getItem("theme");
-    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.setAttribute("data-theme", stored || (prefersDark ? "dark" : "light"));
-  })();
-</script>
-<style>
-  .notfound {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 2rem;
-    gap: 1rem;
-  }
-  .notfound-code {
-    font-family: var(--font-display);
-    font-size: clamp(4rem, 12vw, 7rem);
-    font-weight: 700;
-    line-height: 1;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2, var(--accent)));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-  .notfound h1 {
-    font-family: var(--font-display);
-    font-size: clamp(1.3rem, 3vw, 1.8rem);
-    margin: 0;
-  }
-  .notfound p {
-    color: var(--muted, currentColor);
-    opacity: 0.7;
-    max-width: 32rem;
-    margin: 0;
-  }
-  .notfound .btn { margin-top: 0.5rem; }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body>
 
-<div class="glow glow-1"></div>
-<div class="glow glow-2"></div>
-
 <main class="notfound">
-  <div class="notfound-code">404</div>
-  <h1>This page doesn't exist</h1>
-  <p>The link might be broken, or the page may have moved. Let's get you back on track.</p>
-  <a class="btn btn-primary" href="/">Back to home</a>
+  <h1>There's no page here</h1>
+  <p>The address may be mistyped, or I moved the page.</p>
+  <a class="btn" href="/">Go to the home page</a>
 </main>
 
+<script src="/script.js?v=4"></script>
 </body>
 </html>
